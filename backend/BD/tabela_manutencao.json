@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a15950b0-0ee7-401b-a7b6-7897a2ea0247",
+    "nome": "Bianca",
+    "email": "bianca@gmail.com",
+    "telefone": "19999999",
+    "modelo": "volt-S1",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-10-09",
+    "descricao": "hdjsdsa"
+  },
+  {
+    "id": "fe50677d-145e-4d88-a431-117174be90a7",
+    "nome": "Bianca",
+    "email": "bianca@gmail.com",
+    "telefone": "19999999",
+    "modelo": "volt-pro",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-10-09",
+    "descricao": "Batata"
+  }
+]
